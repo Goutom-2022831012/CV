@@ -204,10 +204,7 @@ h3 {
 }
 
 .chips li {
-  padding: 6px 10px;
   border-radius: 999px;
-  background: var(--chip);
-  border: 1px solid var(--border);
   font-size: 13px;
 }
 
